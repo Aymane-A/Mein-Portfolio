@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630">
+  <rect width="1200" height="630" fill="#18211e"/>
+  <path d="M0 0h1200v630H0z" fill="url(#g)" opacity=".8"/>
+  <g fill="none" stroke="#c7e77c" opacity=".36">
+    <circle cx="920" cy="320" r="205"/>
+    <ellipse cx="920" cy="320" rx="88" ry="205" transform="rotate(32 920 320)"/>
+    <ellipse cx="920" cy="320" rx="205" ry="82" transform="rotate(-32 920 320)"/>
+  </g>
+  <text x="85" y="130" fill="#c7e77c" font-family="Arial,sans-serif" font-size="21" letter-spacing="3">AI / SOFTWARE</text>
+  <text x="75" y="338" fill="#f1f1e8" font-family="Arial,sans-serif" font-size="128" font-weight="600" letter-spacing="-8">Aymane</text>
+  <text x="85" y="407" fill="#c7e77c" font-family="Arial,sans-serif" font-size="37">AI student &amp; software developer</text>
+  <text x="87" y="545" fill="#b7c1b6" font-family="Arial,sans-serif" font-size="19">EST Tétouan</text>
+  <defs>
+    <linearGradient id="g" x1="0" x2="1" y1="0" y2="1">
+      <stop stop-color="#29352e"/>
+      <stop offset="1" stop-color="#18211e"/>
+    </linearGradient>
+  </defs>
+</svg>
