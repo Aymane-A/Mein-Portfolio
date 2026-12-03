@@ -1,8 +1,8 @@
 # Aymane — AI student & software developer
 
-React 18 · TypeScript · Vite · Three.js / React Three Fiber / Drei · GSAP ScrollTrigger · Framer Motion · Lenis
+React 18 · TypeScript · Vite · Three.js · React Three Fiber · Drei
 
-## Run
+## Run locally
 
 ```text
 npm install
@@ -10,29 +10,29 @@ npm run dev
 npm run build
 ```
 
-## Asset requirements
+## V2 experience
 
-See [ASSET-MANIFEST.md](./ASSET-MANIFEST.md) for the audited inventory and missing client assets.
-The interface does not substitute a procedural human or fake project screenshots. It identifies
-missing portrait and project media until approved assets are supplied.
+The approved V2 art direction is a character-free, scroll-driven 3D exhibition. Native scrolling
+travels the camera through six distinct compositions; one persistent WebGL canvas keeps the
+experience continuous. The page uses the supplied palette and verified profile, project, skills
+and education data. The contact form opens a prefilled email draft.
 
-- `public/models/avatar.glb`: professionally modeled and textured personal avatar.
-- `public/screenshots/atlasquant.jpg`, `cv-analyzer.jpg`: genuine project screenshots.
-- `src/data/content.ts`: add verified project descriptions and public repository/demo links.
-- `.env`: set `VITE_CONTACT_EMAIL` to direct the contact form's email draft.
-- `public/models/keyboard.glb`, `contact-sculpture.glb` and `public/environments/studio.hdr`: assets
-  for the planned 3D skill and contact scenes.
+- `src/v2/PortfolioV2.tsx`: accessible navigation, exhibition content and contact behavior.
+- `src/v2/ExperienceScene.tsx`: scroll-linked camera, interactive 3D skill instrument and other forms.
+- `src/v2/v2.css`: V2 visual system, responsive layout and reduced-motion behavior.
+- `src/data/content.ts`: verified profile, skills, projects, journey and configurable contact email.
+- `public/models/portfolio-sculpture.glb`: Blender-authored hero sculpture.
+- `visual-previews/portfolio-sculpture.png`: sculpture render created before integration.
+- `public/models/skill-instrument.glb`: Blender-modeled skill instrument with nine labeled keys.
+- `visual-previews/skill-instrument.png`: instrument render created before integration.
+- `visual-previews/v1-hero-1440x900.jpg` and `visual-previews/v2-hero-1440x900.jpg`: matched first-screen comparison.
 
-## Architecture
+The original implementation is preserved on the `portfolio-v1-backup` branch.
 
-- `src/App.tsx`: Lenis smooth scrolling, GSAP ScrollTrigger progress and reduced-motion handling.
-- `src/sections`: editorial sections, interactive skill keys, project cards and contact form.
-- `src/components/Nav.tsx`: responsive navigation and current-section state.
-- `src/data/content.ts`: personal, skills, project and journey content currently on file.
-- `src/lib/quality.ts`: reduced-motion preference detection.
+## Assets and publishing
 
-## Deploy
-
-This is a Vite application and can be deployed to Vercel. Configure `VITE_CONTACT_EMAIL` in the
-deployment environment and replace the example canonical domain in `robots.txt` and `sitemap.xml`
-when a production domain is available.
+See [ASSET-MANIFEST.md](./ASSET-MANIFEST.md) for missing client assets and tool limitations. The
+reference video, project screenshots, CV Analyzer details, public project URLs and real contact
+destination were not supplied. `hello@aymane.example` is only a placeholder; set `VITE_CONTACT_EMAIL`
+to a real address or endpoint before publishing. Replace the example canonical domain in
+`robots.txt` and `sitemap.xml` once the production domain is known.
