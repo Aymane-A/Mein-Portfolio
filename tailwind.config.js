@@ -1,1 +1,0 @@
-export default {content:['./index.html','./src/**/*.{ts,tsx}'],theme:{extend:{fontFamily:{display:['Fraunces','Georgia','serif'],sans:['Inter','system-ui','sans-serif']},colors:{ink:'#08080a',bone:'#ece7df',mute:'#a39e95',ember:'#d9a066'}}}}

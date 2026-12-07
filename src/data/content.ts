@@ -1,44 +1,32 @@
-export const person = {
-  name: 'Aymane',
-  role: 'AI student & software developer',
-  school: 'École Supérieure de Technologie de Tétouan (EST Tétouan)',
-}
+/**
+ * Module de configuration : Informations de contact et endpoint API
+ *
+ * Responsabilité :
+ * Centraliser les coordonnées publiques (email, LinkedIn, GitHub, CV)
+ * et l'URL de l'endpoint serverless de contact, avec prise en charge
+ * des variables d'environnement Vite (`VITE_*`) et valeurs de repli sûres.
+ *
+ * Sécurité :
+ * Seules des variables publiques non sensibles utilisent le préfixe `VITE_`.
+ * Aucune clé API privée (comme `RESEND_API_KEY`) ne doit figurer ici.
+ */
 
-export const skills = [
-  { group: 'Artificial Intelligence', items: ['Python', 'RAG', 'Gaussian HMM'] },
-  { group: 'Software Engineering', items: ['React', 'Vite', 'Node.js', 'Express'] },
-  { group: 'Databases', items: ['PostgreSQL'] },
-  { group: 'DevOps / MLOps', items: ['DevOps coursework'] },
-]
+export const contactEmail: string = (
+  import.meta.env.VITE_CONTACT_EMAIL || 'khiaraymane07@hotmail.com'
+).trim()
 
-export const projects = [
-  {
-    id: '01',
-    name: 'AtlasQuant AI',
-    summary: 'A full-stack quantitative trading SaaS built with React, Vite, Node, Express and PostgreSQL.',
-    media: '/screenshots/atlasquant.jpg',
-  },
-  {
-    id: '02',
-    name: 'CV Analyzer',
-    summary: '',
-    media: '/screenshots/cv-analyzer.jpg',
-  },
-]
+export const githubUrl: string = (
+  import.meta.env.VITE_GITHUB_URL || 'https://github.com/Aymane-A'
+).trim()
 
-export const journey = [
-  {
-    kind: 'Education',
-    title: 'Artificial Intelligence student',
-    place: 'EST Tétouan',
-    detail: 'Coursework across AI, DevOps and web development.',
-  },
-  {
-    kind: 'Associative involvement',
-    title: 'Enactus Tétouan',
-    place: 'EST Tétouan chapter',
-    detail: '',
-  },
-]
+export const linkedinUrl: string = (
+  import.meta.env.VITE_LINKEDIN_URL || 'https://www.linkedin.com/in/aymane-k-9791a8318'
+).trim()
 
-export const contactEmail = import.meta.env.VITE_CONTACT_EMAIL || 'hello@aymane.example'
+export const cvUrl: string = (
+  import.meta.env.VITE_CV_URL || 'cv-aymane-khiar.pdf'
+).trim()
+
+export const contactEndpoint: string = (
+  import.meta.env.VITE_CONTACT_ENDPOINT || '/api/contact'
+).trim()

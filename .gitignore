@@ -1,7 +1,13 @@
 node_modules/
 dist/
-.env*
+.env
+.env.*
 !.env.example
+.vercel/
+.taste-skill/
 .vscode/
 .github/skills/
 *.log
+coverage/
+playwright-report/
+test-results/
